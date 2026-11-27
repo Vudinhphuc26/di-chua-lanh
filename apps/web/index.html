@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đi Chữa Lành — Prototype Chơi Thử</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="hud-bar">
+        <div class="hud-brand">
+          <span class="brand-badge">ĐI CHỮA LÀNH</span>
+          <span id="hud-scene-title" class="hud-scene-title">Cảnh 1: Căn Phòng Hà Nội</span>
+        </div>
+        <div class="hud-stats">
+          <div class="hud-pill" title="Giờ trong game">
+            <span>🕒</span>
+            <strong id="hud-clock">05:30</strong>
+          </div>
+          <div class="hud-pill hud-budget" title="Quỹ chung của nhóm">
+            <span>💰</span>
+            <strong id="hud-budget">5.000.000đ</strong>
+          </div>
+          <div class="hud-pill" title="Sóng điện thoại">
+            <span>📶</span>
+            <strong id="hud-signal">5G</strong>
+          </div>
+          <div class="hud-pill" title="Cân nặng vali hiện tại">
+            <span>🧳</span>
+            <strong id="hud-weight">0.0 kg</strong>
+          </div>
+        </div>
+      </header>
+
+      <div id="event-toast" class="event-toast">
+        05:30 tại Hà Nội — Vali đang mở, thích nhét gì thì nhét rồi ra sân bay!
+      </div>
+
+      <main class="stage-layout">
+        <section class="canvas-shell">
+          <div id="phaser-container"></div>
+        </section>
+        <aside id="side-panel" class="side-panel"></aside>
+      </main>
+
+      <div id="modal-root" class="modal-root hidden"></div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
