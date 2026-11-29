@@ -1,12 +1,13 @@
 import { spawn } from 'node:child_process';
 
+const spawnOpts = {
+  stdio: 'inherit',
+  shell: process.platform === 'win32',
+};
+
 const children = [
-  spawn('npm', ['--workspace', '@dichualanh/server', 'run', 'dev'], {
-    stdio: 'inherit',
-  }),
-  spawn('npm', ['--workspace', '@dichualanh/web', 'run', 'dev'], {
-    stdio: 'inherit',
-  }),
+  spawn('npm', ['--workspace', '@dichualanh/server', 'run', 'dev'], spawnOpts),
+  spawn('npm', ['--workspace', '@dichualanh/web', 'run', 'dev'], spawnOpts),
 ];
 
 function shutdown(signal) {
