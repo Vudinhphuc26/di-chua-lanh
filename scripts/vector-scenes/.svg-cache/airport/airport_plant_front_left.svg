@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="480" viewBox="0 0 360 480">
+  <defs>
+    <linearGradient id="apPot" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#e88b54"/><stop offset="55%" stop-color="#cf6b36"/><stop offset="100%" stop-color="#a54a1f"/></linearGradient>
+  </defs>
+  
+        <ellipse cx="165" cy="436" rx="90" ry="22" fill="#4a251b" opacity="0.24"/>
+        <g transform="translate(132 232) rotate(-30) scale(1.12)">
+    <path d="M0 44 C-2 22 -2 8 0 0" stroke="#367a17" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C-36 -8 -54 -40 -40 -70 L-16 -56 L-32 -84 C-22 -106 22 -106 32 -84 L16 -56 L40 -70 C54 -40 36 -8 0 0 Z" fill="#469e1f" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-6 -12 C-24 -22 -34 -42 -26 -62 L-8 -48 L-18 -76 C-12 -88 0 -92 0 -92 L0 -12 Z" fill="#7ad938" opacity="0.65"/>
+    <path d="M0 -8 L0 -84 M0 -36 L-22 -50 M0 -56 L20 -68" fill="none" stroke="#387f16" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+        <g transform="translate(198 224) rotate(30) scale(1.08)">
+    <path d="M0 44 C-2 22 -2 8 0 0" stroke="#367a17" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C-36 -8 -54 -40 -40 -70 L-16 -56 L-32 -84 C-22 -106 22 -106 32 -84 L16 -56 L40 -70 C54 -40 36 -8 0 0 Z" fill="#4ba822" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-6 -12 C-24 -22 -34 -42 -26 -62 L-8 -48 L-18 -76 C-12 -88 0 -92 0 -92 L0 -12 Z" fill="#82e03c" opacity="0.65"/>
+    <path d="M0 -8 L0 -84 M0 -36 L-22 -50 M0 -56 L20 -68" fill="none" stroke="#387f16" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+        <g transform="translate(165 198) rotate(0) scale(1.2)">
+    <path d="M0 44 C-2 22 -2 8 0 0" stroke="#367a17" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C-36 -8 -54 -40 -40 -70 L-16 -56 L-32 -84 C-22 -106 22 -106 32 -84 L16 -56 L40 -70 C54 -40 36 -8 0 0 Z" fill="#5cc42b" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-6 -12 C-24 -22 -34 -42 -26 -62 L-8 -48 L-18 -76 C-12 -88 0 -92 0 -92 L0 -12 Z" fill="#a0f24d" opacity="0.65"/>
+    <path d="M0 -8 L0 -84 M0 -36 L-22 -50 M0 -56 L20 -68" fill="none" stroke="#387f16" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+        <polygon points="94,312 236,312 216,434 114,434" fill="url(#apPot)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="84" y="286" width="162" height="34" rx="12" fill="#f09960" stroke="#4a251b" stroke-width="5"/>
+        
+</svg>

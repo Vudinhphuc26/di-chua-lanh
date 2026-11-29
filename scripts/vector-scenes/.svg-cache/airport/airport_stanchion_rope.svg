@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="120" viewBox="0 0 470 120">
+  <defs>
+    <linearGradient id="metalPost" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#d7e4ec"/><stop offset="45%" stop-color="#ffffff"/><stop offset="100%" stop-color="#8ea2ae"/></linearGradient>
+  </defs>
+  
+        <!-- Bóng đổ nền -->
+        <ellipse cx="27" cy="108" rx="20" ry="6" fill="#4a251b" opacity="0.22"/>
+        <ellipse cx="235" cy="108" rx="20" ry="6" fill="#4a251b" opacity="0.22"/>
+        <ellipse cx="443" cy="108" rx="20" ry="6" fill="#4a251b" opacity="0.22"/>
+
+        <!-- Dây nhung đỏ võng tự nhiên -->
+        <path d="M27 36 Q131 64 235 36 Q339 64 443 36" fill="none" stroke="#4a251b" stroke-width="15" stroke-linecap="round"/>
+        <path d="M27 36 Q131 64 235 36 Q339 64 443 36" fill="none" stroke="#ff574d" stroke-width="9" stroke-linecap="round"/>
+        <path d="M40 38 Q131 62 222 38 M248 38 Q339 62 430 38" fill="none" stroke="#ff9d96" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- 3 trụ inox -->
+        
+          <ellipse cx="27" cy="104" rx="18" ry="7" fill="#c7d6de" stroke="#4a251b" stroke-width="3.5"/>
+          <rect x="19" y="26" width="16" height="78" rx="5" fill="url(#metalPost)" stroke="#4a251b" stroke-width="3.5"/>
+          <circle cx="27" cy="24" r="10" fill="#ffd24c" stroke="#4a251b" stroke-width="3.5"/>
+        
+          <ellipse cx="235" cy="104" rx="18" ry="7" fill="#c7d6de" stroke="#4a251b" stroke-width="3.5"/>
+          <rect x="227" y="26" width="16" height="78" rx="5" fill="url(#metalPost)" stroke="#4a251b" stroke-width="3.5"/>
+          <circle cx="235" cy="24" r="10" fill="#ffd24c" stroke="#4a251b" stroke-width="3.5"/>
+        
+          <ellipse cx="443" cy="104" rx="18" ry="7" fill="#c7d6de" stroke="#4a251b" stroke-width="3.5"/>
+          <rect x="435" y="26" width="16" height="78" rx="5" fill="url(#metalPost)" stroke="#4a251b" stroke-width="3.5"/>
+          <circle cx="443" cy="24" r="10" fill="#ffd24c" stroke="#4a251b" stroke-width="3.5"/>
+        
+        
+</svg>

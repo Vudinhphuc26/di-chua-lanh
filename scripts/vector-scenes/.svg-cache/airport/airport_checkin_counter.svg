@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="420" viewBox="0 0 780 420">
+  <defs>
+    <linearGradient id="counterWood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e09a56"/><stop offset="100%" stop-color="#b56c32"/></linearGradient>
+  </defs>
+  
+        <!-- Bóng đổ chân quầy -->
+        <ellipse cx="380" cy="368" rx="340" ry="34" fill="#4a251b" opacity="0.22"/>
+        <!-- Phần thân quầy sau (phía trên phải) -->
+        <rect x="400" y="138" width="290" height="175" rx="16" fill="#c77e40" stroke="#4a251b" stroke-width="5"/>
+        <rect x="386" y="124" width="318" height="28" rx="10" fill="#f5bd76" stroke="#4a251b" stroke-width="4.5"/>
+
+        <!-- Quầy check-in cong chính bên trái -->
+        <path d="M56 172 L526 172 L526 352 Q290 385 56 352 Z" fill="url(#counterWood)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Mặt quầy sáng bóng -->
+        <path d="M40 156 L542 156 L556 188 Q295 212 30 188 Z" fill="#ffd28a" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Dải trang trí xanh & kem mặt trước -->
+        <rect x="128" y="218" width="320" height="58" rx="14" fill="#52b8f2" stroke="#4a251b" stroke-width="4"/>
+        <circle cx="172" cy="247" r="14" fill="#fffaf0"/>
+        <rect x="200" y="238" width="180" height="18" rx="9" fill="#fffaf0"/>
+        <!-- Màn hình nhân viên check-in trên mặt bàn -->
+        <g transform="translate(200 100)">
+          <rect x="0" y="0" width="94" height="62" rx="10" fill="#6b4534" stroke="#4a251b" stroke-width="4"/>
+          <rect x="8" y="8" width="78" height="46" rx="6" fill="#67d0f5"/>
+          <rect x="34" y="62" width="26" height="14" fill="#6b4534" stroke="#4a251b" stroke-width="3.5"/>
+        </g>
+        
+</svg>

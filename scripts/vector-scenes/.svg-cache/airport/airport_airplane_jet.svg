@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="220" viewBox="0 0 380 220">
+  <defs>
+    <linearGradient id="planeBody" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffffff"/><stop offset="75%" stop-color="#eaf4fa"/><stop offset="100%" stop-color="#c0d6e4"/></linearGradient>
+  </defs>
+  
+        <g transform="rotate(-11 190 110)">
+          <!-- Đuôi đứng -->
+          <polygon points="56,112 24,48 64,48 104,112" fill="#3aaef2" stroke="#4a251b" stroke-width="4.5" stroke-linejoin="round"/>
+          <!-- Cánh xa -->
+          <polygon points="182,102 152,58 192,58 232,102" fill="#d4e6f2" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+          <!-- Thân máy bay -->
+          <path d="M52 114 C52 96 105 92 260 92 C312 92 346 106 346 122 C346 138 308 144 252 144 L86 144 C56 144 52 130 52 114 Z" fill="url(#planeBody)" stroke="#4a251b" stroke-width="5"/>
+          <!-- Kính buồng lái + cửa sổ -->
+          <path d="M298 102 C316 104 328 110 330 117 L296 117 Z" fill="#46bae6" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="138" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="162" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="186" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="210" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="234" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="258" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/><circle cx="280" cy="116" r="6" fill="#70d3fa" stroke="#4a251b" stroke-width="2.5"/>
+          <!-- Đường sơn xanh dọc thân -->
+          <line x1="78" y1="128" x2="316" y2="128" stroke="#3aaef2" stroke-width="6" stroke-linecap="round"/>
+          <!-- Cánh gần + động cơ -->
+          <polygon points="175,134 114,178 160,178 236,134" fill="#f7fcff" stroke="#4a251b" stroke-width="4.5" stroke-linejoin="round"/>
+          <ellipse cx="182" cy="156" rx="22" ry="11" fill="#ff8f3d" stroke="#4a251b" stroke-width="3.5"/>
+        </g>
+        
+</svg>

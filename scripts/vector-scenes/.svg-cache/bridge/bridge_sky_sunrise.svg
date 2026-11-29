@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bnSky" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#62c4ff"/><stop offset="42%" stop-color="#a8e4ff"/><stop offset="75%" stop-color="#fff0c4"/><stop offset="100%" stop-color="#ffd79a"/></linearGradient>
+  </defs>
+  
+        <rect width="1920" height="1080" fill="url(#bnSky)"/>
+        <circle cx="960" cy="410" r="145" fill="#fff6bd" opacity="0.58"/>
+        <circle cx="960" cy="410" r="82" fill="#fffbe6" opacity="0.88"/>
+        <g transform="translate(260 180) scale(1.05)">
+    <ellipse cx="0" cy="20" rx="98" ry="26" fill="#d9eeff" opacity="0.7"/>
+    <path d="M-86 16 C-102 16 -108 -6 -88 -14 C-86 -36 -56 -46 -36 -30 C-22 -58 24 -58 38 -28 C60 -38 88 -24 84 -2 C102 4 98 22 76 22 Z" fill="#ffffff" stroke="#9ec9e8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-74 -12 C-62 -26 -42 -26 -30 -16 M-12 -36 C6 -44 26 -36 32 -20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+        <g transform="translate(650 130) scale(0.85)">
+    <ellipse cx="0" cy="20" rx="98" ry="26" fill="#d9eeff" opacity="0.7"/>
+    <path d="M-86 16 C-102 16 -108 -6 -88 -14 C-86 -36 -56 -46 -36 -30 C-22 -58 24 -58 38 -28 C60 -38 88 -24 84 -2 C102 4 98 22 76 22 Z" fill="#fffaf0" stroke="#9ec9e8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-74 -12 C-62 -26 -42 -26 -30 -16 M-12 -36 C6 -44 26 -36 32 -20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+        <g transform="translate(1270 145) scale(0.92)">
+    <ellipse cx="0" cy="20" rx="98" ry="26" fill="#d9eeff" opacity="0.7"/>
+    <path d="M-86 16 C-102 16 -108 -6 -88 -14 C-86 -36 -56 -46 -36 -30 C-22 -58 24 -58 38 -28 C60 -38 88 -24 84 -2 C102 4 98 22 76 22 Z" fill="#ffffff" stroke="#9ec9e8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-74 -12 C-62 -26 -42 -26 -30 -16 M-12 -36 C6 -44 26 -36 32 -20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+        <g transform="translate(1670 195) scale(1.08)">
+    <ellipse cx="0" cy="20" rx="98" ry="26" fill="#d9eeff" opacity="0.7"/>
+    <path d="M-86 16 C-102 16 -108 -6 -88 -14 C-86 -36 -56 -46 -36 -30 C-22 -58 24 -58 38 -28 C60 -38 88 -24 84 -2 C102 4 98 22 76 22 Z" fill="#fffaf0" stroke="#9ec9e8" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-74 -12 C-62 -26 -42 -26 -30 -16 M-12 -36 C6 -44 26 -36 32 -20" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+        
+</svg>

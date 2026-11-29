@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220">
+  <defs>
+    <radialGradient id="bulbGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff8b8" stop-opacity="0.95"/><stop offset="60%" stop-color="#ffd75e" stop-opacity="0.45"/><stop offset="100%" stop-color="#ffd75e" stop-opacity="0"/></radialGradient>
+  </defs>
+  
+        <path d="M22 28 Q210 135 420 62 Q630 142 818 32" fill="none" stroke="#4a251b" stroke-width="4.5" stroke-linecap="round"/>
+        
+          <circle cx="88" cy="86" r="28" fill="url(#bulbGlow)"/>
+          <rect x="83" y="68" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="88" cy="85" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="85" cy="81" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="175" cy="112" r="28" fill="url(#bulbGlow)"/>
+          <rect x="170" y="94" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="175" cy="111" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="172" cy="107" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="268" cy="112" r="28" fill="url(#bulbGlow)"/>
+          <rect x="263" y="94" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="268" cy="111" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="265" cy="107" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="358" cy="92" r="28" fill="url(#bulbGlow)"/>
+          <rect x="353" y="74" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="358" cy="91" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="355" cy="87" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="462" cy="90" r="28" fill="url(#bulbGlow)"/>
+          <rect x="457" y="72" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="462" cy="89" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="459" cy="85" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="555" cy="114" r="28" fill="url(#bulbGlow)"/>
+          <rect x="550" y="96" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="555" cy="113" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="552" cy="109" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="652" cy="114" r="28" fill="url(#bulbGlow)"/>
+          <rect x="647" y="96" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="652" cy="113" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="649" cy="109" r="3.5" fill="#ffffff"/>
+        
+          <circle cx="742" cy="86" r="28" fill="url(#bulbGlow)"/>
+          <rect x="737" y="68" width="10" height="8" rx="3" fill="#70432c" stroke="#4a251b" stroke-width="2.5"/>
+          <circle cx="742" cy="85" r="11" fill="#fff6a8" stroke="#4a251b" stroke-width="3"/>
+          <circle cx="739" cy="81" r="3.5" fill="#ffffff"/>
+        
+        
+</svg>

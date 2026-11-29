@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340">
+  <defs>
+    <radialGradient id="rugGrad" cx="50%" cy="45%" r="52%"><stop offset="0%" stop-color="#fff8e2"/><stop offset="75%" stop-color="#f5d9a1"/><stop offset="100%" stop-color="#e0b772"/></radialGradient>
+  </defs>
+  
+        <ellipse cx="410" cy="178" rx="392" ry="144" fill="#4a251b" opacity="0.18"/>
+        <ellipse cx="410" cy="168" rx="386" ry="138" fill="url(#rugGrad)" stroke="#4a251b" stroke-width="5"/>
+        <ellipse cx="410" cy="168" rx="338" ry="116" fill="none" stroke="#cf9a54" stroke-width="10" stroke-dasharray="18 10"/>
+        <ellipse cx="410" cy="168" rx="270" ry="90" fill="none" stroke="#fff9eb" stroke-width="7"/>
+        <ellipse cx="410" cy="168" rx="195" ry="64" fill="none" stroke="#cf9a54" stroke-width="8" stroke-dasharray="14 8"/>
+        <ellipse cx="410" cy="168" rx="115" ry="38" fill="#ffeec8" stroke="#d8a55d" stroke-width="4"/>
+        
+</svg>

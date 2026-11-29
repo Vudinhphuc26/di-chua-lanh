@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="480" viewBox="0 0 620 480">
+  <defs>
+    <linearGradient id="xrayMint" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d8f5ea"/><stop offset="55%" stop-color="#a3dece"/><stop offset="100%" stop-color="#78bfb0"/></linearGradient>
+  </defs>
+  
+        <ellipse cx="320" cy="422" rx="260" ry="34" fill="#4a251b" opacity="0.24"/>
+
+        <!-- Đế băng chuyền con lăn bên trái -->
+        <rect x="52" y="328" width="34" height="84" rx="8" fill="#a8b6be" stroke="#4a251b" stroke-width="4.5"/>
+        <polygon points="32,305 220,305 220,348 32,348" fill="#7c8f99" stroke="#4a251b" stroke-width="4.5"/>
+        <g fill="#d9e6ed" stroke="#4a251b" stroke-width="3">
+          <circle cx="56" cy="326" r="9"/><circle cx="86" cy="326" r="9"/><circle cx="116" cy="326" r="9"/><circle cx="146" cy="326" r="9"/><circle cx="176" cy="326" r="9"/>
+        </g>
+
+        <!-- Bệ đỡ nhỏ cho đèn báo beaconGlow tại (310, 23) -->
+        <rect x="284" y="38" width="52" height="22" rx="8" fill="#ffca4b" stroke="#4a251b" stroke-width="4"/>
+
+        <!-- Thân vòm máy soi an ninh lớn -->
+        <rect x="195" y="54" width="352" height="352" rx="48" fill="url(#xrayMint)" stroke="#4a251b" stroke-width="5"/>
+        <path d="M225 74 H515" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity="0.72"/>
+
+        <!-- Khoang hầm soi & rèm chì -->
+        <rect x="228" y="122" width="236" height="224" rx="26" fill="#4d3d38" stroke="#4a251b" stroke-width="5"/>
+        <!-- Dải rèm chì rủ -->
+        <g fill="#5b6670" stroke="#4a251b" stroke-width="3">
+          <rect x="240" y="130" width="32" height="162" rx="5"/><rect x="276" y="130" width="32" height="162" rx="5"/><rect x="312" y="130" width="32" height="162" rx="5"/><rect x="348" y="130" width="32" height="162" rx="5"/><rect x="384" y="130" width="32" height="162" rx="5"/><rect x="420" y="130" width="32" height="162" rx="5"/>
+        </g>
+        <!-- Băng chuyền dẫn ra -->
+        <polygon points="195,296 472,296 472,380 185,380" fill="#8998a1" stroke="#4a251b" stroke-width="4.5"/>
+        <rect x="215" y="314" width="235" height="24" rx="6" fill="#5e6b73" stroke="#4a251b" stroke-width="3"/>
+
+        <!-- Mặt hông bên phải máy soi có màn hình & nút điều khiển -->
+        <rect x="492" y="135" width="42" height="142" rx="10" fill="#fff8e8" stroke="#4a251b" stroke-width="4"/>
+        <rect x="500" y="148" width="26" height="44" rx="5" fill="#46bae6" stroke="#4a251b" stroke-width="2.5"/>
+        <circle cx="513" cy="218" r="8" fill="#8be034" stroke="#4a251b" stroke-width="2.5"/>
+        <circle cx="513" cy="246" r="8" fill="#ff574d" stroke="#4a251b" stroke-width="2.5"/>
+        
+</svg>

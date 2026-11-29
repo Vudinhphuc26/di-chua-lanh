@@ -1,0 +1,175 @@
+{
+  "version": "4.0",
+  "artDirection": "M's Farm Multi-Layer Cozy 3/4 Diorama (1920x1080) with transparent window/sky cutouts, modular cel-shaded M's Farm Chibi rigs, chunky #4a281d outlines, and harmonized UI art",
+  "palette": {
+    "paperCream": "#FFF9EC",
+    "paperDeep": "#F5EBD4",
+    "amber": "#F5B041",
+    "terracotta": "#E85A47",
+    "bananaLeaf": "#2E7D5B",
+    "coastalTeal": "#2B8EAD",
+    "ink": "#4A281D"
+  },
+  "assets": [
+    {
+      "id": "bg_home_sky_rooftops",
+      "file": "backdrops/bg_home_sky_rooftops.jpg",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "HomePackingScene (Layer 0 exterior sky & Hanoi rooftops)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_home_hanoi_room",
+      "file": "backdrops/bg_home_hanoi_room.png",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "HomePackingScene (Layer 2 room foreground with window alpha cutout)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_airport_exterior",
+      "file": "backdrops/bg_airport_exterior.jpg",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "AirportTransitScene (Layer 0 tarmac, palms, control tower)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_airport_interior",
+      "file": "backdrops/bg_airport_interior.png",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "AirportTransitScene (Layer 4 hall interior with transparent glass panes)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_bridge_sky_mountains",
+      "file": "backdrops/bg_bridge_sky_mountains.jpg",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "GoldenBridgeCheckinScene (Layer 0 Ba Na Hills mountains, sky, cable wire)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_bridge_deck_hands",
+      "file": "backdrops/bg_bridge_deck_hands.png",
+      "size": "1920x1080",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-scene-layers.py", "license": "project-owned" },
+      "scene": "GoldenBridgeCheckinScene (Layer 3 center-bridge walkway & giant stone hands)",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "prop_suitcase_closed",
+      "file": "props/prop_suitcase_closed.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & HUD Dock",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "prop_suitcase_open",
+      "file": "props/prop_suitcase_open.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_cccd",
+      "file": "props/item_cccd.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_ao_hoa_chuoi",
+      "file": "props/item_ao_hoa_chuoi.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene, TravelTrunkModal & HUD Dock",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_ao_khoac_gio",
+      "file": "props/item_ao_khoac_gio.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_ao_ba_lo",
+      "file": "props/item_ao_ba_lo.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_ao_len_cuu",
+      "file": "props/item_ao_len_cuu.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_quan_bo_thung",
+      "file": "props/item_quan_bo_thung.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_kem_chong_nang",
+      "file": "props/item_kem_chong_nang.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_keo_cat_ga",
+      "file": "props/item_keo_cat_ga.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_nuoc_mam_500ml",
+      "file": "props/item_nuoc_mam_500ml.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_sau_rieng_ri6",
+      "file": "props/item_sau_rieng_ri6.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_cuc_da_3kg",
+      "file": "props/item_cuc_da_3kg.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene & TravelTrunkModal",
+      "technical_checks_passed": true
+    },
+    {
+      "id": "item_dep_to_ong",
+      "file": "props/item_dep_to_ong.png",
+      "size": "256x256",
+      "source": { "kind": "ai_generated", "tool": "image-generator + scripts/process-game-art.py", "license": "project-owned" },
+      "scene": "HomePackingScene, TravelTrunkModal & HUD Dock",
+      "technical_checks_passed": true
+    }
+  ]
+}

@@ -8,9 +8,11 @@
     "apps/*"
   ],
   "scripts": {
-    "dev": "npm --workspace @dichualanh/web run dev",
+    "dev": "node scripts/dev-all.mjs",
+    "dev:web": "npm --workspace @dichualanh/web run dev",
+    "dev:server": "npm --workspace @dichualanh/server run dev",
     "build": "npm --workspace @dichualanh/web run build",
-    "typecheck": "tsc -p packages/shared/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "typecheck": "tsc -p packages/shared/tsconfig.json --noEmit && tsc -p apps/server/tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
     "test": "vitest run"
   },
   "devDependencies": {

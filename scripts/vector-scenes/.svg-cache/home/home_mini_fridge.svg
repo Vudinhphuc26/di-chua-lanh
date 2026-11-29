@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="420" viewBox="0 0 290 420">
+  <defs>
+    <linearGradient id="fridgeMint" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#b9f0cb"/><stop offset="55%" stop-color="#88d6a6"/><stop offset="100%" stop-color="#5eb382"/></linearGradient>
+  </defs>
+  
+        <!-- Bóng sàn dưới tủ lạnh -->
+        <ellipse cx="150" cy="378" rx="115" ry="26" fill="#4a251b" opacity="0.24"/>
+        <!-- Chân tủ -->
+        <rect x="58" y="346" width="26" height="24" rx="8" fill="#5e4034" stroke="#4a251b" stroke-width="4"/>
+        <rect x="206" y="346" width="26" height="24" rx="8" fill="#5e4034" stroke="#4a251b" stroke-width="4"/>
+
+        <!-- Thân tủ lạnh bo tròn -->
+        <rect x="42" y="54" width="206" height="304" rx="34" fill="url(#fridgeMint)" stroke="#4a251b" stroke-width="5"/>
+        <!-- Mặt nóc sáng bóng đỡ chai nước mắm -->
+        <path d="M56 76 C56 60 234 60 234 76" fill="none" stroke="#e4ffec" stroke-width="9" stroke-linecap="round"/>
+        <!-- Đường chia 2 cánh tủ -->
+        <line x1="46" y1="168" x2="244" y2="168" stroke="#4a251b" stroke-width="4.5"/>
+        <!-- Tay nắm chrome -->
+        <rect x="64" y="110" width="16" height="42" rx="8" fill="#fffaf0" stroke="#4a251b" stroke-width="3.5"/>
+        <rect x="64" y="186" width="16" height="58" rx="8" fill="#fffaf0" stroke="#4a251b" stroke-width="3.5"/>
+        <!-- Miếng sáng dọc thân tủ -->
+        <rect x="212" y="88" width="14" height="232" rx="7" fill="#ffffff" opacity="0.34"/>
+        
+</svg>

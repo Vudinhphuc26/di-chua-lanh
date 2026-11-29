@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="420" viewBox="0 0 320 420">
+  <defs>
+    <linearGradient id="scalePad" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#d7e6ea"/><stop offset="100%" stop-color="#a5bcc5"/></linearGradient>
+  </defs>
+  
+        <ellipse cx="160" cy="368" rx="138" ry="28" fill="#4a251b" opacity="0.24"/>
+        <!-- Cột đứng đỡ màn hình -->
+        <rect x="145" y="138" width="30" height="158" rx="8" fill="#e8ddc8" stroke="#4a251b" stroke-width="4.5"/>
+        <!-- Khung màn hình LED ở ĐÚNG tâm local (160, 92) -->
+        <rect x="64" y="34" width="192" height="116" rx="22" fill="#4f6c78" stroke="#4a251b" stroke-width="5"/>
+        <rect x="76" y="46" width="168" height="92" rx="14" fill="#1d4f58" stroke="#fff7e2" stroke-width="3"/>
+        <path d="M84 54 H232" stroke="#5ed4d8" stroke-width="3" opacity="0.45"/>
+
+        <!-- Đế cân rộng phía dưới -->
+        <rect x="24" y="286" width="272" height="76" rx="22" fill="#b87640" stroke="#4a251b" stroke-width="5"/>
+        <rect x="28" y="268" width="264" height="58" rx="20" fill="url(#scalePad)" stroke="#4a251b" stroke-width="5"/>
+        <rect x="52" y="280" width="216" height="10" rx="5" fill="#ffffff" opacity="0.55"/>
+        
+</svg>

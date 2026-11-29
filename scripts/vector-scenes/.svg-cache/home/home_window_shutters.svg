@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="540" viewBox="0 0 660 540">
+  <defs>
+    <linearGradient id="shutterWood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#d98f54"/><stop offset="100%" stop-color="#b06430"/></linearGradient>
+  </defs>
+  
+        <!-- Khung vòm chính đục trong suốt ở giữa (local window: x 145..515, y 80..460) -->
+        <path fill-rule="evenodd" fill="url(#shutterWood)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"
+          d="M 122 224 C 122 38, 538 38, 538 224 L 538 476 L 122 476 Z
+             M 148 222 C 148 74, 512 74, 512 222 L 512 452 L 148 452 Z"/>
+        <!-- Bậu cửa sổ dưới -->
+        <rect x="110" y="462" width="440" height="26" rx="10" fill="#e6a267" stroke="#4a251b" stroke-width="4.5"/>
+        <rect x="122" y="466" width="416" height="8" rx="4" fill="#ffe2b5" opacity="0.65"/>
+
+        <!-- Thanh chia vòm mảnh & kính phản chiếu nhẹ -->
+        <path d="M148 222 H512 M330 98 V452 M148 338 H512" stroke="#8e4f27" stroke-width="5" opacity="0.75"/>
+        <polygon points="164,235 235,235 164,345" fill="#ffffff" opacity="0.22"/>
+        <polygon points="344,235 415,235 344,345" fill="#ffffff" opacity="0.22"/>
+
+        <!-- Cánh cửa chớp trái mở ra -->
+        <polygon points="130,218 22,196 22,456 130,452" fill="url(#shutterWood)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <g stroke="#783d19" stroke-width="4" stroke-linecap="round">
+          <line x1="36" y1="228" x2="116" y2="238"/><line x1="36" y1="258" x2="116" y2="268"/><line x1="36" y1="288" x2="116" y2="298"/><line x1="36" y1="318" x2="116" y2="328"/><line x1="36" y1="348" x2="116" y2="358"/><line x1="36" y1="378" x2="116" y2="388"/><line x1="36" y1="408" x2="116" y2="418"/>
+        </g>
+
+        <!-- Cánh cửa chớp phải mở ra -->
+        <polygon points="530,218 638,196 638,456 530,452" fill="url(#shutterWood)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <g stroke="#783d19" stroke-width="4" stroke-linecap="round">
+          <line x1="544" y1="238" x2="624" y2="228"/><line x1="544" y1="268" x2="624" y2="258"/><line x1="544" y1="298" x2="624" y2="288"/><line x1="544" y1="328" x2="624" y2="318"/><line x1="544" y1="358" x2="624" y2="348"/><line x1="544" y1="388" x2="624" y2="378"/><line x1="544" y1="418" x2="624" y2="408"/>
+        </g>
+        
+</svg>

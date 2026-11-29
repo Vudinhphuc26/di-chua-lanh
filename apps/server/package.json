@@ -1,0 +1,17 @@
+{
+  "name": "@dichualanh/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "types": "wrangler types",
+    "deploy:dry-run": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@dichualanh/shared": "*"
+  },
+  "devDependencies": {
+    "wrangler": "^4.14.0"
+  }
+}

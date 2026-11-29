@@ -2,48 +2,113 @@
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Đi Chữa Lành — Prototype Chơi Thử</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Đi Chữa Lành — M's Farm Co-op Travel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="app">
-      <header class="hud-bar">
-        <div class="hud-brand">
-          <span class="brand-badge">ĐI CHỮA LÀNH</span>
-          <span id="hud-scene-title" class="hud-scene-title">Cảnh 1: Căn Phòng Hà Nội</span>
-        </div>
-        <div class="hud-stats">
-          <div class="hud-pill" title="Giờ trong game">
-            <span>🕒</span>
-            <strong id="hud-clock">05:30</strong>
-          </div>
-          <div class="hud-pill hud-budget" title="Quỹ chung của nhóm">
-            <span>💰</span>
-            <strong id="hud-budget">5.000.000đ</strong>
-          </div>
-          <div class="hud-pill" title="Sóng điện thoại">
-            <span>📶</span>
-            <strong id="hud-signal">5G</strong>
-          </div>
-          <div class="hud-pill" title="Cân nặng vali hiện tại">
-            <span>🧳</span>
-            <strong id="hud-weight">0.0 kg</strong>
-          </div>
-        </div>
-      </header>
-
-      <div id="event-toast" class="event-toast">
-        05:30 tại Hà Nội — Vali đang mở, thích nhét gì thì nhét rồi ra sân bay!
-      </div>
-
-      <main class="stage-layout">
-        <section class="canvas-shell">
-          <div id="phaser-container"></div>
-        </section>
-        <aside id="side-panel" class="side-panel"></aside>
+      <!-- Full-Bleed Game Stage (100vw x 100dvh) -->
+      <main class="stage-viewport">
+        <div id="phaser-container"></div>
       </main>
 
-      <div id="modal-root" class="modal-root hidden"></div>
+      <!-- 35100cfd Glossy Tycoon HUD Overlay -->
+      <div class="hud-layer">
+        <header class="tycoon-top-stack">
+          <div class="tycoon-top-bar">
+            <div class="tycoon-bar-left">
+              <button
+                class="avatar-medal-btn"
+                id="btn-hud-avatar"
+                aria-label="Mở Tủ Đồ & Diện Mạo"
+                title="Đổi diện mạo & Camera AI"
+              >
+                <canvas id="hud-avatar-mini" width="96" height="96"></canvas>
+              </button>
+
+              <div class="tycoon-money-pill hud-budget" title="Quỹ chung của nhóm">
+                <span class="tycoon-money-coin" id="res-icon-coin"></span>
+                <strong id="hud-budget-val">5.000.000đ</strong>
+                <button
+                  class="tycoon-plus-orb"
+                  id="btn-add-budget"
+                  aria-label="Mở Lên Plan & Vé"
+                  title="Chọn vé & Lịch trình"
+                ></button>
+              </div>
+              <span id="hud-player-name" class="tycoon-player-chip">Bạn (Trưởng đoàn)</span>
+            </div>
+
+            <div class="tycoon-bar-right">
+              <div class="tycoon-stat-pill tycoon-time-pill" title="Giờ hiện tại, Sóng 5G & Địa điểm">
+                <span class="tycoon-stat-icon" id="res-icon-clock"></span>
+                <strong id="hud-scene-label">05:30 • 5G • Phòng Hà Nội</strong>
+              </div>
+
+              <div class="tycoon-stat-pill" title="Tinh thần & Thể lực">
+                <span class="tycoon-stat-icon" id="res-icon-mood"></span>
+                <strong id="hud-mood-val">100%</strong>
+                <button
+                  class="tycoon-plus-orb"
+                  id="btn-add-mood"
+                  aria-label="Xem tình trạng nhân vật"
+                  title="Tủ đồ & Trạng thái"
+                ></button>
+              </div>
+
+              <div class="tycoon-stat-pill" title="Tổ đội Co-op 1–4P">
+                <span class="tycoon-stat-icon" id="res-icon-coop"></span>
+                <strong id="hud-coop-val">1/4P</strong>
+                <button
+                  class="tycoon-plus-orb"
+                  id="btn-add-coop"
+                  data-popover-trigger="1"
+                  aria-label="Mời bạn Co-op 1-4P"
+                  title="Tạo phòng / Mời bạn Co-op"
+                ></button>
+              </div>
+
+              <button
+                class="tycoon-gear-btn"
+                id="btn-open-menu"
+                data-popover-trigger="1"
+                aria-label="Menu, Cài đặt & Co-op"
+                title="Cài đặt, Tổ đội Co-op & Chơi lại"
+              ></button>
+            </div>
+          </div>
+
+          <div class="tycoon-stage-banner" aria-label="Tiến trình chặng">
+            <span id="hud-stage-label" class="tycoon-stage-label">CHẶNG 1/3</span>
+            <div class="tycoon-progress-track">
+              <div id="hud-journey-fill" class="tycoon-progress-fill" style="width: 33%"></div>
+            </div>
+            <span id="hud-stage-pct" class="tycoon-stage-pct">33%</span>
+          </div>
+
+          <div id="event-toast" class="tycoon-toast-card" role="status" aria-live="polite">
+            05:30 tại Hà Nội — Bấm đồ trong phòng hoặc bấm Vali trên thảm!
+          </div>
+        </header>
+
+        <!-- Bottom Dock: Cream-Peach 3D Bevel Tiles (Left) & Glossy Orange Hero CTA (Right) -->
+        <div class="hud-bottom-corners">
+          <nav id="hud-dock-left" class="hud-dock-left" aria-label="Công cụ nhanh"></nav>
+          <div id="hud-dock-right" class="hud-dock-right"></div>
+        </div>
+      </div>
+
+      <!-- M's Farm • PLOT • Wooden Callout Popover Layer -->
+      <div id="quick-popover" class="quick-popover hidden" role="dialog" aria-label="Bảng nhanh"></div>
+
+      <!-- Modal Layer (DECORATION Bottom Drawer / DAILY REWARD Celebration Modal) -->
+      <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true"></div>
     </div>
 
     <script type="module" src="/src/main.ts"></script>

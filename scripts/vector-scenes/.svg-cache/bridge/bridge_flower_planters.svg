@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="640" viewBox="0 0 1920 640">
+  <defs>
+    
+  </defs>
+  
+          <g transform="translate(118 492) scale(1.05 1.05)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+          <g transform="translate(355 392) scale(0.78 0.78)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+          <g transform="translate(560 308) scale(0.54 0.54)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+          <g transform="translate(1802 492) scale(-1.05 1.05)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+          <g transform="translate(1565 392) scale(-0.78 0.78)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+          <g transform="translate(1360 308) scale(-0.54 0.54)">
+            <ellipse cx="0" cy="48" rx="108" ry="18" fill="#4a251b" opacity="0.24"/>
+            <!-- Khung chậu đá phối cảnh -->
+            <polygon points="-98,0 98,0 84,48 -84,48" fill="#cfc1ae" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+            <rect x="-106" y="-14" width="212" height="20" rx="8" fill="#e8dcc8" stroke="#4a251b" stroke-width="4.5"/>
+            <!-- Tán lá xanh bóng -->
+            <path d="M-88 -14 C-92 -42 -48 -54 -24 -38 C-4 -62 34 -58 50 -36 C78 -48 98 -32 88 -14 Z" fill="#63bf28" stroke="#4a251b" stroke-width="4"/>
+            <!-- Hoa cúc tím & vàng kem -->
+            <circle cx="-54" cy="-24" r="14" fill="#a283f5" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-54" cy="-24" r="5" fill="#fff294"/>
+            <circle cx="-12" cy="-36" r="15" fill="#fff7d6" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="-12" cy="-36" r="5" fill="#ffae2b"/>
+            <circle cx="28" cy="-28" r="14" fill="#b497ff" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="28" cy="-28" r="5" fill="#fff294"/>
+            <circle cx="62" cy="-20" r="12" fill="#ffd966" stroke="#4a251b" stroke-width="3"/>
+            <circle cx="62" cy="-20" r="4" fill="#ff7340"/>
+          </g>
+        
+</svg>

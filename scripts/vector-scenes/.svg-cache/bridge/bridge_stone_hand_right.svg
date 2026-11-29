@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="680" viewBox="0 0 860 680">
+  <defs>
+    <linearGradient id="stoneLight" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f0e8da"/><stop offset="60%" stop-color="#cfc3b0"/><stop offset="100%" stop-color="#afa18c"/></linearGradient><linearGradient id="stoneBase" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#dfd3c1"/><stop offset="100%" stop-color="#9e907b"/></linearGradient>
+  </defs>
+  
+  <g transform="translate(860 0) scale(-1 1)">
+    <!-- Cánh tay khổng lồ vươn từ vách núi -->
+    <path d="M-20 555 L178 355 L385 425 L220 680 L-20 680 Z" fill="url(#stoneBase)" stroke="#4a251b" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M18 655 L175 495 L235 530 L105 675 Z" fill="#9a8c78" opacity="0.55"/>
+
+    <!-- 4 ngón tay đá khổng lồ với khối 3D & đốt ngón rõ ràng -->
+    <path d="M168 388 C154 235 162 152 192 148 C218 145 232 208 234 344 Z" fill="url(#stoneLight)" stroke="#4a251b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M225 344 C222 154 235 76 268 74 C300 72 312 148 302 336 Z" fill="url(#stoneLight)" stroke="#4a251b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M294 338 C304 134 322 52 358 54 C394 56 396 142 378 346 Z" fill="url(#stoneLight)" stroke="#4a251b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M370 358 C392 168 416 98 448 106 C480 114 474 202 436 380 Z" fill="url(#stoneLight)" stroke="#4a251b" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Mảng bóng đổ cạnh bên từng ngón tạo độ khối điêu khắc -->
+    <path d="M204 156 C220 164 226 230 226 338 L210 338 C210 232 204 176 198 158 Z" fill="#a89a85" opacity="0.55"/>
+    <path d="M280 82 C298 92 304 174 294 332 L278 332 C286 184 282 104 274 84 Z" fill="#a89a85" opacity="0.55"/>
+    <path d="M368 62 C386 72 388 168 372 340 L356 340 C370 180 370 84 360 64 Z" fill="#a89a85" opacity="0.55"/>
+    <path d="M452 114 C468 126 462 218 428 374 L414 372 C446 226 452 134 444 114 Z" fill="#a89a85" opacity="0.55"/>
+
+    <!-- Nếp đốt & vết nứt cổ kính trên thân ngón -->
+    <g stroke="#706658" stroke-width="3.5" fill="none" stroke-linecap="round">
+      <path d="M174 242 Q196 238 214 244"/>
+      <path d="M238 196 Q266 190 288 198 M240 264 Q264 260 284 266"/>
+      <path d="M318 184 Q348 178 374 186 M314 258 Q344 252 368 260"/>
+      <path d="M396 220 Q424 216 446 224"/>
+      <path d="M266 144 L274 172 M344 128 L336 164 L348 198 M422 174 L412 208"/>
+    </g>
+
+    <!-- Lòng bàn tay & cổ tay nâng cầu -->
+    <path d="M168 368 C210 318 390 322 468 395 L536 472 C466 565 305 568 184 480 Z" fill="url(#stoneBase)" stroke="#4a251b" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Ngón cái to khỏe đỡ lan can -->
+    <path d="M430 432 C472 308 504 242 544 252 C584 262 586 354 522 472 Z" fill="url(#stoneLight)" stroke="#4a251b" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M488 338 Q522 332 546 346 M514 374 L498 408" stroke="#706658" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+    <!-- Thảm rêu xanh non hữu cơ phủ mềm trên ngọn đá (gợn sóng rủ tự nhiên thay vì hình móng tay) -->
+    <path d="M160 186 C158 156 176 142 195 144 C214 146 228 164 226 190 C216 178 205 198 195 186 C184 202 170 176 160 186 Z" fill="#7ad938" stroke="#4a251b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M232 126 C228 84 250 68 272 70 C296 72 310 92 306 130 C292 114 282 138 268 122 C256 140 242 112 232 126 Z" fill="#8be841" stroke="#4a251b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M310 112 C310 66 334 48 360 50 C388 52 400 76 394 114 C380 96 368 122 352 104 C338 122 324 96 310 112 Z" fill="#8be841" stroke="#4a251b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M396 154 C402 110 426 96 450 102 C472 108 480 132 468 164 C456 148 442 168 430 152 C418 166 406 144 396 154 Z" fill="#7ad938" stroke="#4a251b" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M498 302 C504 256 528 242 552 250 C572 258 578 286 566 314 C554 298 540 318 528 302 C516 316 506 294 498 302 Z" fill="#8be841" stroke="#4a251b" stroke-width="3.5" stroke-linejoin="round"/>
+
+    <!-- Rêu & bụi dương xỉ bồng bềnh quanh lòng bàn tay đá -->
+    <path d="M174 416 C188 378 232 372 260 392 C292 364 344 368 372 396 C406 376 452 388 470 428 C462 454 426 454 402 442 C376 462 332 458 304 442 C272 464 226 458 206 438 C192 448 176 436 174 416 Z" fill="#6fd12a" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M214 402 Q278 380 344 404 M376 402 Q418 390 450 416" fill="none" stroke="#c3ff70" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Dây leo rủ mềm kèm lá tim xanh bóng -->
+    <path d="M222 444 C214 508 238 552 224 618 M316 448 C308 498 326 538 316 592 M424 448 C416 520 438 564 426 632" fill="none" stroke="#367a17" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="212" cy="476" rx="13" ry="7.5" transform="rotate(-25 212 476)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="232" cy="514" rx="13" ry="7.5" transform="rotate(22 232 514)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="216" cy="556" rx="13" ry="7.5" transform="rotate(-20 216 556)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="234" cy="594" rx="13" ry="7.5" transform="rotate(18 234 594)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="308" cy="486" rx="13" ry="7.5" transform="rotate(-24 308 486)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="324" cy="528" rx="13" ry="7.5" transform="rotate(24 324 528)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="310" cy="566" rx="13" ry="7.5" transform="rotate(-18 310 566)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="416" cy="488" rx="13" ry="7.5" transform="rotate(-22 416 488)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="434" cy="532" rx="13" ry="7.5" transform="rotate(24 434 532)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="418" cy="576" rx="13" ry="7.5" transform="rotate(-20 418 576)" fill="#8be841" stroke="#4a251b" stroke-width="3"/><ellipse cx="432" cy="610" rx="13" ry="7.5" transform="rotate(18 432 610)" fill="#8be841" stroke="#4a251b" stroke-width="3"/>
+  </g>
+</svg>

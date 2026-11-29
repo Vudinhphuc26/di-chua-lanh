@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="480" viewBox="0 0 660 480">
+  <defs>
+    <linearGradient id="bedWood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c77c45"/><stop offset="100%" stop-color="#904e23"/></linearGradient><linearGradient id="quiltPeach" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#ffa985"/><stop offset="65%" stop-color="#f27f59"/><stop offset="100%" stop-color="#d95c38"/></linearGradient>
+  </defs>
+  
+        <!-- Bóng sàn dưới gầm giường -->
+        <ellipse cx="330" cy="415" rx="285" ry="44" fill="#4a251b" opacity="0.25"/>
+
+        <!-- Đầu giường gỗ phía sau -->
+        <rect x="130" y="34" width="398" height="128" rx="20" fill="url(#bedWood)" stroke="#4a251b" stroke-width="5"/>
+        <rect x="122" y="16" width="32" height="156" rx="14" fill="#d98f54" stroke="#4a251b" stroke-width="5"/>
+        <rect x="504" y="16" width="32" height="156" rx="14" fill="#d98f54" stroke="#4a251b" stroke-width="5"/>
+        <circle cx="138" cy="18" r="14" fill="#e9a467" stroke="#4a251b" stroke-width="4.5"/>
+        <circle cx="520" cy="18" r="14" fill="#e9a467" stroke="#4a251b" stroke-width="4.5"/>
+
+        <!-- Đệm kem trắng êm -->
+        <polygon points="145,108 514,108 564,258 96,258" fill="#fffaf0" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <!-- 2 gối ngủ êm -->
+        <rect x="168" y="88" width="144" height="58" rx="24" fill="#fffef7" stroke="#4a251b" stroke-width="4.5"/>
+        <rect x="336" y="88" width="144" height="58" rx="24" fill="#fffef7" stroke="#4a251b" stroke-width="4.5"/>
+        <path d="M192 104 Q240 96 288 104 M360 104 Q408 96 456 104" fill="none" stroke="#f0d9b8" stroke-width="4" stroke-linecap="round"/>
+
+        <!-- Chăn bông cam đào phủ rộng đỡ đủ 5 món đồ -->
+        <path d="M112 162 Q330 144 546 162 L572 342 Q330 364 88 342 Z" fill="url(#quiltPeach)" stroke="#4a251b" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Nếp chần bông & vệt sáng trên mặt chăn -->
+        <path d="M135 220 Q330 206 525 220 M115 278 Q330 264 545 278" fill="none" stroke="#bd4728" stroke-width="3.5" opacity="0.4"/>
+        <path d="M148 182 Q280 172 415 178" fill="none" stroke="#ffd8c4" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+
+        <!-- Thành đuôi giường gỗ mặt trước -->
+        <rect x="78" y="302" width="504" height="84" rx="18" fill="url(#bedWood)" stroke="#4a251b" stroke-width="5"/>
+        <rect x="74" y="290" width="32" height="128" rx="12" fill="#d98f54" stroke="#4a251b" stroke-width="5"/>
+        <rect x="554" y="290" width="32" height="128" rx="12" fill="#d98f54" stroke="#4a251b" stroke-width="5"/>
+        <rect x="122" y="320" width="416" height="44" rx="10" fill="#a85e30" stroke="#4a251b" stroke-width="3.5"/>
+        
+</svg>

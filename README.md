@@ -1,4 +1,4 @@
-# ĐI CHỮA LÀNH — Hồ Sơ Dự Án & Prototype Chơi Thử (Phase 0)
+# ĐI CHỮA LÀNH — Hồ Sơ Dự Án & Bản Co-op 1–4P (Phase 0 + Phase 1)
 
 > **Triết lý thiết kế cốt lõi:** *Tự do tuyệt đối & Hậu quả tự nhiên (No Hand-Holding).* Không ép phân vai, không bảng luật lệ đầu màn — người chơi tự do hành động như ngoài đời thật và tự gánh chịu hệ quả ở các chặng sau.
 
@@ -23,20 +23,24 @@ Tài liệu thiết kế ý tưởng gốc: [ĐI CHỮA LÀNH.md](./%C4%90I%20CH
 ```text
 .
 ├── ĐI CHỮA LÀNH.md                  # Bản thiết kế ý tưởng gốc (v5.0)
+├── .agents/skills/                  # 39 Agent Skills (35 cộng đồng + 4 custom Đi Chữa Lành)
 ├── docs/                            # Bộ hồ sơ quản trị & kỹ thuật 16 tuần
 ├── packages/
-│   └── shared/                      # @dichualanh/shared — Lõi logic xác định (deterministic) dùng chung Client & Server
-│       ├── src/types.ts             # Định nghĩa dữ liệu Vali, Sinh lý, Sao kê, Xung đột đám đông
+│   └── shared/                      # @dichualanh/shared — Lõi logic xác định & giao thức Co-op dùng chung
+│       ├── src/types.ts             # Định nghĩa Vali, Sinh lý, Lịch trình Plan, Sao kê, 1–4P Roster
 │       ├── src/itemsCatalog.ts      # Danh mục 12 vật phẩm đời thực kèm Hidden Tags
+│       ├── src/tripPlanner.ts       # Bảng Lên Plan Chung (Vé 2h sáng 5kg, KS View Biển dán tường, Điểm đến)
 │       ├── src/consequenceEngine.ts # Bộ máy Làm trước – Hậu quả nổ sau & Sao kê quyết toán
-│       └── src/crowdConflict.ts     # Máy trạng thái Xếp hàng / Chen hàng / Quick-Chat / An ninh
+│       ├── src/crowdConflict.ts     # Máy trạng thái Xếp hàng / Chen hàng / Quick-Chat / An ninh
+│       └── src/protocol.ts          # Wire protocol & Pure Room Reducer cho Durable Object
 └── apps/
-    └── web/                         # @dichualanh/web — Prototype 3 cảnh chơi thử trên trình duyệt (Phaser 3 + Vite + Webcam AR)
+    ├── server/                      # @dichualanh/server — Cloudflare Worker + Durable Object (TripRoomDO SQLite + Hibernation WS)
+    └── web/                         # @dichualanh/web — Web Client Phaser 3 + Co-op Client + Voice DeadZone + Webcam AR
 ```
 
 ---
 
-## 3. Chạy Nhanh Bản Prototype Trên Máy
+## 3. Chạy Thử Chế Độ Co-op 1–4 Người & Solo Trên Máy
 
 Yêu cầu: **Node.js >= 20** và **npm**.
 
@@ -44,14 +48,14 @@ Yêu cầu: **Node.js >= 20** và **npm**.
 # 1. Cài đặt phụ thuộc toàn Monorepo
 npm install
 
-# 2. Kiểm tra kiểu dữ liệu, chạy Unit Test lõi nhân quả và Build kiểm chứng
+# 2. Kiểm tra kiểu dữ liệu, chạy Unit Test và Build kiểm chứng
 npm run typecheck && npm run test && npm run build
 
-# 3. Khởi chạy Prototype chơi thử trên trình duyệt (mặc định http://localhost:5173)
+# 3. Khởi chạy đồng thời Server Durable Objects (:8787) + Web Client (:5173)
 npm run dev
 ```
 
-### Luồng chơi thử Prototype Phase 0 (3 Cảnh liên hoàn)
-1. **Cảnh 1 — Căn Phòng Hà Nội (05:30):** Tự do đi lại nhét đồ vào vali (kéo, nước mắm 500ml, sầu riêng, cục đá 3kg...) không hề có cảnh báo đỏ; bật/tắt công tắc bình nóng lạnh và vòi nước; dùng nút **Tác động vật lý** (cốc đầu / ném dép tổ ong) lên người bạn đồng hành.
-2. **Cảnh 2 — Sân Bay Nội Bài (07:15):** Chọn đứng xếp hàng hoặc bấm **Chen Hàng** (nổ đấu khẩu Quick-Chat 5 giây / ẩu đả / gọi An ninh sân bay), sau đó bước lên cân điện tử & máy soi X-quang — bấm **Mặc chồng áo lên người** để lách phí quá cân 7kg!
-3. **Cảnh 3 — Đỉnh Cầu Vàng Đà Nẵng & Sao Kê:** Bật Webcam thật ghép mặt trực tiếp vào đầu nhân vật (vẫn còn nguyên cục u đầu & đống áo mặc chồng), tạo dáng chụp ảnh kỷ niệm **3-2-1** tải Polaroid PNG, và mở **Tờ Sao Kê Bóc Phốt** (bất ngờ nổ hóa đơn điện 2.000.000đ nếu Cảnh 1 quên tắt bình nóng lạnh).
+### Cách test Co-op 2–4 người ngay trên 1 máy:
+1. Mở `http://localhost:5173`, bấm **`🌐 Tạo Phòng Co-op (1–4P)`** trên thanh HUD.
+2. Bấm **`🔗 Copy Link Mời`** (dạng `http://localhost:5173/?room=XXXXXX`) rồi mở sang **tab trình duyệt thứ 2, 3, 4** — mỗi tab tự động nhận một nhân vật (`P1`, `P2`, `P3`, `P4`) và đồng bộ thời gian thực!
+3. Mở **`📋 Mở Bảng Lên Plan Chung`** để các thành viên tự do tranh nhau đặt vé 2h sáng (tụt giới hạn hành lý xuống `5kg`), đặt khách sạn "View Biển" dán tường, hoặc ghim lịch Massage VIP đốt quỹ chung.

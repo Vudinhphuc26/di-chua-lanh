@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="600" viewBox="0 0 1920 600">
+  <defs>
+    <linearGradient id="deckG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#ffd275"/><stop offset="50%" stop-color="#e89d45"/><stop offset="100%" stop-color="#be6f26"/></linearGradient>
+  </defs>
+  
+        <rect x="0" y="217" width="1920" height="383" fill="url(#deckG)" stroke="#4a251b" stroke-width="5"/>
+        <!-- Nan ván gỗ phối cảnh hội tụ -->
+        <g stroke="#7c4215" stroke-width="3.5" opacity="0.55">
+          <line x1="-76" y1="217" x2="-1392" y2="600"/><line x1="-2" y1="217" x2="-1224" y2="600"/><line x1="72" y1="217" x2="-1056" y2="600"/><line x1="146" y1="217" x2="-888" y2="600"/><line x1="220" y1="217" x2="-720" y2="600"/><line x1="294" y1="217" x2="-552" y2="600"/><line x1="368" y1="217" x2="-384" y2="600"/><line x1="442" y1="217" x2="-216" y2="600"/><line x1="516" y1="217" x2="-48" y2="600"/><line x1="590" y1="217" x2="120" y2="600"/><line x1="664" y1="217" x2="288" y2="600"/><line x1="738" y1="217" x2="456" y2="600"/><line x1="812" y1="217" x2="624" y2="600"/><line x1="886" y1="217" x2="792" y2="600"/><line x1="960" y1="217" x2="960" y2="600"/><line x1="1034" y1="217" x2="1128" y2="600"/><line x1="1108" y1="217" x2="1296" y2="600"/><line x1="1182" y1="217" x2="1464" y2="600"/><line x1="1256" y1="217" x2="1632" y2="600"/><line x1="1330" y1="217" x2="1800" y2="600"/><line x1="1404" y1="217" x2="1968" y2="600"/><line x1="1478" y1="217" x2="2136" y2="600"/><line x1="1552" y1="217" x2="2304" y2="600"/><line x1="1626" y1="217" x2="2472" y2="600"/><line x1="1700" y1="217" x2="2640" y2="600"/><line x1="1774" y1="217" x2="2808" y2="600"/><line x1="1848" y1="217" x2="2976" y2="600"/><line x1="1922" y1="217" x2="3144" y2="600"/><line x1="1996" y1="217" x2="3312" y2="600"/>
+        </g>
+        <!-- Đường ánh sáng ngang mặt cầu -->
+        <line x1="0" y1="223" x2="1920" y2="223" stroke="#fff3be" stroke-width="5" opacity="0.65"/>
+        <rect x="0" y="532" width="1920" height="68" fill="#8f4f1c" stroke="#4a251b" stroke-width="5"/>
+        
+</svg>

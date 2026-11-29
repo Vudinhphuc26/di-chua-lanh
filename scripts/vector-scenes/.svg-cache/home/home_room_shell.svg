@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="backWallG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff8e6"/><stop offset="70%" stop-color="#ffefc8"/><stop offset="100%" stop-color="#f6daaa"/></linearGradient><linearGradient id="leftWallG" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#fce7be"/><stop offset="100%" stop-color="#ebc68d"/></linearGradient><linearGradient id="returnWallG" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#f2d3a2"/><stop offset="100%" stop-color="#dfba84"/></linearGradient><linearGradient id="floorG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#eab36a"/><stop offset="55%" stop-color="#dc984a"/><stop offset="100%" stop-color="#c67d33"/></linearGradient><linearGradient id="trimWoodG" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#c27947"/><stop offset="100%" stop-color="#98562b"/></linearGradient>
+  </defs>
+  
+        <!-- Trần nhà ấm sáng tránh hở trắng góc trên -->
+        <rect x="0" y="0" width="1920" height="120" fill="#fff7e2"/>
+        <!-- Tường chính giữa đục rỗng ô cửa sổ vòm (x:825..1195, y:155..535) -->
+        <path fill-rule="evenodd" fill="url(#backWallG)" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"
+          d="M 348 62 L 1355 62 L 1355 645 L 348 645 Z
+             M 825 292 C 825 150, 1195 150, 1195 292 L 1195 535 L 825 535 Z"/>
+
+        <!-- Đường chân sáng nhẹ ở trần sau -->
+        <rect x="352" y="84" width="999" height="10" fill="#ffffff" opacity="0.45"/>
+
+        <!-- Tường trái nghiêng phối cảnh -->
+        <polygon points="0,0 348,62 348,645 0,855" fill="url(#leftWallG)" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Tường vát phải -->
+        <polygon points="1355,62 1465,0 1465,785 1355,645" fill="url(#returnWallG)" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Tường mặt tiền phải -->
+        <polygon points="1465,0 1920,0 1920,785 1465,785" fill="#fae6c4" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+
+        <!-- Chỉ gỗ trần -->
+        <polygon points="0,0 348,62 348,86 0,26" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+        <rect x="348" y="62" width="1007" height="24" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+        <polygon points="1355,62 1465,0 1465,24 1355,86" fill="#8e4e26" stroke="#4a251b" stroke-width="4"/>
+        <rect x="1465" y="0" width="455" height="24" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+
+        <!-- Len chân tường gỗ -->
+        <polygon points="0,822 348,618 348,648 0,858" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+        <rect x="348" y="618" width="1007" height="30" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+        <polygon points="1355,618 1465,752 1465,785 1355,648" fill="#8e4e26" stroke="#4a251b" stroke-width="4"/>
+        <rect x="1465" y="752" width="455" height="34" fill="url(#trimWoodG)" stroke="#4a251b" stroke-width="4"/>
+
+        <!-- Sàn gỗ sồi ấm phối cảnh tụ -->
+        <polygon points="348,645 1355,645 1465,784 1920,784 1920,1080 0,1080 0,855" fill="url(#floorG)" stroke="#4a251b" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Nan ván sàn phối cảnh -->
+        <g stroke="#7a401c" stroke-width="3" opacity="0.38">
+          <line x1="480" y1="645" x2="210" y2="1080"/>
+          <line x1="650" y1="645" x2="480" y2="1080"/>
+          <line x1="820" y1="645" x2="770" y2="1080"/>
+          <line x1="990" y1="645" x2="1070" y2="1080"/>
+          <line x1="1160" y1="645" x2="1370" y2="1080"/>
+          <line x1="1330" y1="645" x2="1670" y2="1080"/>
+          <line x1="1580" y1="784" x2="1910" y2="1080"/>
+          <line x1="170" y1="765" x2="1520" y2="765"/>
+          <line x1="40" y1="880" x2="1920" y2="880"/>
+          <line x1="0" y1="985" x2="1920" y2="985"/>
+        </g>
+        <!-- Đường highlight bóng mặt sàn -->
+        <polygon points="355,648 1350,648 1455,782 1915,782 1915,795 1445,795 1340,660 365,660 15,870 15,856" fill="#ffefc9" opacity="0.35"/>
+        
+</svg>

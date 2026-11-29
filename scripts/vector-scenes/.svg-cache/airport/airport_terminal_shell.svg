@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="archWood" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#d98f54"/><stop offset="100%" stop-color="#a55d2b"/></linearGradient><linearGradient id="apCol" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#fff8e8"/><stop offset="65%" stop-color="#f5deb3"/><stop offset="100%" stop-color="#dfbe89"/></linearGradient><linearGradient id="apFloor" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#fff3d4"/><stop offset="100%" stop-color="#ead0a2"/></linearGradient>
+  </defs>
+  
+        <!-- Trần vòm gỗ + bức tường bao đục 3 vòm kính lớn trong suốt bằng evenodd -->
+        <path fill-rule="evenodd" fill="url(#archWood)" stroke="#4a251b" stroke-width="4.5" stroke-linejoin="round"
+          d="M 0 0 L 1920 0 L 1920 650 L 0 650 Z
+             M 56 260 Q 320 96 588 260 L 588 615 L 56 615 Z
+             M 664 260 Q 960 92 1256 260 L 1256 615 L 664 615 Z
+             M 1332 260 Q 1600 96 1864 260 L 1864 615 L 1332 615 Z"/>
+
+        <!-- Nan gỗ trang trí trên vòm trần -->
+        <g stroke="#783e19" stroke-width="3" opacity="0.48">
+          <line x1="160" y1="0" x2="195" y2="175"/>
+          <line x1="340" y1="0" x2="340" y2="145"/>
+          <line x1="520" y1="0" x2="495" y2="180"/>
+          <line x1="820" y1="0" x2="845" y2="165"/>
+          <line x1="960" y1="0" x2="960" y2="140"/>
+          <line x1="1100" y1="0" x2="1075" y2="165"/>
+          <line x1="1420" y1="0" x2="1445" y2="180"/>
+          <line x1="1600" y1="0" x2="1600" y2="145"/>
+          <line x1="1780" y1="0" x2="1745" y2="175"/>
+        </g>
+
+        <!-- Thanh khung chia cửa kính mảnh màu nâu gỗ -->
+        <g stroke="#92532b" stroke-width="5">
+          <line x1="56" y1="360" x2="1864" y2="360"/>
+          <line x1="56" y1="485" x2="1864" y2="485"/>
+          <line x1="190" y1="165" x2="190" y2="615"/><line x1="322" y1="165" x2="322" y2="615"/><line x1="455" y1="165" x2="455" y2="615"/><line x1="810" y1="165" x2="810" y2="615"/><line x1="960" y1="165" x2="960" y2="615"/><line x1="1110" y1="165" x2="1110" y2="615"/><line x1="1465" y1="165" x2="1465" y2="615"/><line x1="1600" y1="165" x2="1600" y2="615"/><line x1="1732" y1="165" x2="1732" y2="615"/>
+        </g>
+        <!-- Thanh dầm ngang kem chạy qua sảnh -->
+        <rect x="0" y="344" width="1920" height="24" fill="#f5deb3" stroke="#4a251b" stroke-width="4"/>
+
+        <!-- 4 cột sảnh kem sáng -->
+        
+          <rect x="-4" y="140" width="62" height="520" rx="8" fill="url(#apCol)" stroke="#4a251b" stroke-width="4.5"/>
+        
+          <rect x="588" y="140" width="76" height="520" rx="8" fill="url(#apCol)" stroke="#4a251b" stroke-width="4.5"/>
+        
+          <rect x="1256" y="140" width="76" height="520" rx="8" fill="url(#apCol)" stroke="#4a251b" stroke-width="4.5"/>
+        
+          <rect x="1864" y="140" width="62" height="520" rx="8" fill="url(#apCol)" stroke="#4a251b" stroke-width="4.5"/>
+        
+
+        <!-- Sàn gạch men sảnh Nội Bài + bóng nắng chéo -->
+        <rect x="0" y="615" width="1920" height="465" fill="url(#apFloor)" stroke="#4a251b" stroke-width="4.5"/>
+        <g stroke="#c9a472" stroke-width="3" opacity="0.52">
+          <line x1="0" y1="685" x2="1920" y2="685"/>
+          <line x1="0" y1="768" x2="1920" y2="768"/>
+          <line x1="0" y1="868" x2="1920" y2="868"/>
+          <line x1="0" y1="976" x2="1920" y2="976"/>
+          <line x1="180" y1="615" x2="-15" y2="1080"/><line x1="390" y1="615" x2="247.5" y2="1080"/><line x1="600" y1="615" x2="510" y2="1080"/><line x1="810" y1="615" x2="772.5" y2="1080"/><line x1="1020" y1="615" x2="1035" y2="1080"/><line x1="1230" y1="615" x2="1297.5" y2="1080"/><line x1="1440" y1="615" x2="1560" y2="1080"/><line x1="1650" y1="615" x2="1822.5" y2="1080"/>
+        </g>
+        <!-- Vệt nắng sàn phản chiếu từ vòm kính -->
+        <polygon points="150,620 480,620 350,1080 -30,1080" fill="#ffffff" opacity="0.22"/>
+        <polygon points="780,620 1120,620 1040,1080 650,1080" fill="#ffffff" opacity="0.22"/>
+        <polygon points="1410,620 1750,620 1730,1080 1320,1080" fill="#ffffff" opacity="0.22"/>
+        
+</svg>

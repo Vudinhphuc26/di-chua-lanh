@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620">
+  <defs>
+    <linearGradient id="farMtn" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#8fd1c4"/><stop offset="100%" stop-color="#5ca49e"/></linearGradient>
+  </defs>
+  
+        <path d="M0 245 Q240 120 490 220 T960 265 T1460 190 T1920 225 L1920 620 L0 620 Z" fill="url(#farMtn)" opacity="0.86"/>
+        <path d="M0 320 Q360 220 720 300 T1380 285 T1920 295 L1920 620 L0 620 Z" fill="#6db892" opacity="0.72"/>
+        
+</svg>

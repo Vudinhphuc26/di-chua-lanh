@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="240" viewBox="0 0 380 240">
+  <defs>
+    <linearGradient id="boardBlue" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#d7effd"/><stop offset="100%" stop-color="#a5d7f5"/></linearGradient>
+  </defs>
+  
+        <!-- 2 thanh treo thép trần -->
+        <rect x="92" y="0" width="10" height="44" fill="#d9e4ea" stroke="#4a251b" stroke-width="3.5"/>
+        <rect x="278" y="0" width="10" height="44" fill="#d9e4ea" stroke="#4a251b" stroke-width="3.5"/>
+        <!-- Thân bảng -->
+        <rect x="20" y="38" width="340" height="176" rx="22" fill="#4a251b" opacity="0.22" transform="translate(6 8)"/>
+        <rect x="20" y="38" width="340" height="176" rx="22" fill="url(#boardBlue)" stroke="#4a251b" stroke-width="5"/>
+        <rect x="34" y="52" width="312" height="40" rx="10" fill="#2c92d8" stroke="#4a251b" stroke-width="3.5"/>
+        <circle cx="62" cy="72" r="10" fill="#fffaf0"/>
+        <rect x="82" y="66" width="120" height="12" rx="6" fill="#fffaf0"/>
+        <rect x="34" y="106" width="312" height="92" rx="12" fill="#224e73" stroke="#4a251b" stroke-width="3.5"/>
+        <!-- Dòng thông tin chuyến bay -->
+        <g fill="#7ce8ff">
+          <rect x="48" y="122" width="90" height="12" rx="5"/>
+          <rect x="155" y="122" width="100" height="12" rx="5" fill="#ffd859"/>
+          <rect x="275" y="122" width="54" height="12" rx="5" fill="#8be034"/>
+          <rect x="48" y="146" width="90" height="12" rx="5"/>
+          <rect x="155" y="146" width="100" height="12" rx="5" fill="#ffd859"/>
+          <rect x="275" y="146" width="54" height="12" rx="5"/>
+          <rect x="48" y="170" width="90" height="12" rx="5"/>
+          <rect x="155" y="170" width="100" height="12" rx="5" fill="#ffd859"/>
+          <rect x="275" y="170" width="54" height="12" rx="5"/>
+        </g>
+        
+</svg>

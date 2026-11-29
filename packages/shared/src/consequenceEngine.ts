@@ -1,7 +1,14 @@
 import { findCatalogItem } from './itemsCatalog';
+import {
+  applyDestinationPlanConsequences,
+  createDefaultTripPlan,
+  getEffectiveCarryOnLimitKg,
+} from './tripPlanner';
 import type {
   AirportInspectionReport,
+  CharacterAppearance,
   CharacterId,
+  CharacterState,
   FinalSettlementReport,
   LedgerEntry,
   SuitcaseItem,
@@ -16,6 +23,57 @@ export const SHARP_WEAPON_FINE_VND = 500_000;
 export const ODOROUS_BANNED_FINE_VND = 500_000;
 export const WATER_HEATER_EVN_FINE_VND = 2_000_000;
 export const FAUCET_FLOOD_FINE_VND = 1_500_000;
+
+const SLOT_DEFAULTS: Record<CharacterId, { name: string; appearance: CharacterAppearance }> = {
+  player: {
+    name: 'Bạn (Trưởng đoàn)',
+    appearance: {
+      outfitId: 'denim_overalls',
+      hairStyle: 'long_wavy',
+      hairColor: '#ffde37',
+      skinTone: '#fed7b2',
+      shirtColor: 0x709eb9,
+      expression: 'chill',
+      accessory: 'none',
+    },
+  },
+  buddy: {
+    name: 'Thằng Bạn Thân',
+    appearance: {
+      outfitId: 'ao_dai_vn',
+      hairStyle: 'short_spiky',
+      hairColor: '#582b26',
+      skinTone: '#fed7b2',
+      shirtColor: 0xe5595d,
+      expression: 'laugh',
+      accessory: 'non_la',
+    },
+  },
+  p3: {
+    name: 'Bạn Thân #3',
+    appearance: {
+      outfitId: 'hoodie_street',
+      hairStyle: 'bun_top',
+      hairColor: '#582b26',
+      skinTone: '#fed7b2',
+      shirtColor: 0x5ea8dc,
+      expression: 'laugh',
+      accessory: 'hoa_su',
+    },
+  },
+  p4: {
+    name: 'Bạn Thân #4',
+    appearance: {
+      outfitId: 'vip_chic',
+      hairStyle: 'long_wavy',
+      hairColor: '#784436',
+      skinTone: '#fed7b2',
+      shirtColor: 0xbf7a6b,
+      expression: 'shock',
+      accessory: 'mu_tai_beo',
+    },
+  },
+};
 
 function clamp(val: number, min: number, max: number): number {
   return Math.max(min, Math.min(max, val));
@@ -32,6 +90,76 @@ export function formatVnd(amount: number): string {
   return `${amount.toLocaleString('vi-VN')}đ`;
 }
 
+export function createCharacterState(
+  id: CharacterId,
+  customName?: string,
+  isOnline = false,
+): CharacterState {
+  const preset = SLOT_DEFAULTS[id];
+  const appearance: CharacterAppearance = { ...preset.appearance };
+  return {
+    id,
+    name: customName?.trim() || preset.name,
+    shirtColor: appearance.shirtColor,
+    fallbackFace: appearance.expression,
+    appearance,
+    isOnline,
+    physiology: {
+      stamina: 95,
+      hydration: 90,
+      bodyTempC: 36.7,
+      bladderUrgency: 10,
+      stress: 10,
+      chill: 70,
+      bruiseLevel: 0,
+      sunburnLevel: 0,
+      extraShirtLayers: 0,
+      faceDoodle: false,
+    },
+  };
+}
+
+export function updateCharacterAppearance(
+  state: TripState,
+  slot: CharacterId,
+  patch: Partial<CharacterAppearance>,
+  customName?: string,
+): CharacterState {
+  const char = ensureCharacterSlot(state, slot, customName, state.characters[slot]?.isOnline ?? false);
+  char.appearance = {
+    ...char.appearance,
+    ...patch,
+  };
+  char.shirtColor = char.appearance.shirtColor;
+  char.fallbackFace = char.appearance.expression;
+  if (customName !== undefined && customName.trim()) {
+    char.name = customName.trim().slice(0, 24);
+  }
+  state.lastEventMessage = `${char.name} vừa thay đổi diện mạo!`;
+  return char;
+}
+
+export function ensureCharacterSlot(
+  state: TripState,
+  slot: CharacterId,
+  customName?: string,
+  isOnline = true,
+): CharacterState {
+  if (!state.characters[slot]) {
+    state.characters[slot] = createCharacterState(slot, customName, isOnline);
+  } else {
+    if (customName?.trim()) {
+      state.characters[slot].name = customName.trim();
+    }
+    state.characters[slot].isOnline = isOnline;
+  }
+
+  if (!state.connectedSlots.includes(slot)) {
+    state.connectedSlots.push(slot);
+  }
+  return state.characters[slot];
+}
+
 export function createInitialTripState(): TripState {
   return {
     currentScene: 'home',
@@ -46,43 +174,12 @@ export function createInitialTripState(): TripState {
     },
     suitcase: [],
     characters: {
-      player: {
-        id: 'player',
-        name: 'Bạn (Trưởng đoàn)',
-        shirtColor: 0xf5b041,
-        fallbackFace: 'chill',
-        physiology: {
-          stamina: 95,
-          hydration: 90,
-          bodyTempC: 36.7,
-          bladderUrgency: 10,
-          stress: 10,
-          chill: 70,
-          bruiseLevel: 0,
-          sunburnLevel: 0,
-          extraShirtLayers: 0,
-          faceDoodle: false,
-        },
-      },
-      buddy: {
-        id: 'buddy',
-        name: 'Thằng Bạn Thân',
-        shirtColor: 0x2e7d5b,
-        fallbackFace: 'derp',
-        physiology: {
-          stamina: 95,
-          hydration: 88,
-          bodyTempC: 36.8,
-          bladderUrgency: 15,
-          stress: 12,
-          chill: 75,
-          bruiseLevel: 0,
-          sunburnLevel: 0,
-          extraShirtLayers: 0,
-          faceDoodle: false,
-        },
-      },
+      player: createCharacterState('player', 'Bạn (Trưởng đoàn)', false),
+      buddy: createCharacterState('buddy', 'Thằng Bạn Thân', false),
     },
+    connectedSlots: ['player'],
+    plan: createDefaultTripPlan(),
+    planModified: false,
     ledger: [],
     airportResolved: false,
     homeReturnEvaluated: false,
@@ -134,9 +231,21 @@ export function togglePackItem(
 }
 
 /**
- * Nhét trộm cục đá 3kg vào vali như trò đùa của thằng bạn thân.
+ * Dọn sạch toàn bộ vật phẩm đang nằm trong vali trả về đúng vị trí trong phòng.
  */
-export function sneakPrankRock(state: TripState): boolean {
+export function clearSuitcase(state: TripState): number {
+  const count = state.suitcase.length;
+  state.suitcase = [];
+  if (count > 0) {
+    state.lastEventMessage = 'Đã dọn sạch toàn bộ đồ khỏi vali trả về phòng.';
+  }
+  return count;
+}
+
+/**
+ * Nhét trộm cục đá 3kg vào vali như trò đùa của đồng đội.
+ */
+export function sneakPrankRock(state: TripState, actorId: CharacterId = 'buddy'): boolean {
   if (isItemInSuitcase(state, 'cuc_da_3kg')) {
     return false;
   }
@@ -148,9 +257,10 @@ export function sneakPrankRock(state: TripState): boolean {
     weightKg: rock.weightKg,
     icon: rock.icon,
     tags: [...rock.tags],
-    packedByPlayerId: 'buddy',
+    packedByPlayerId: actorId,
   });
-  state.lastEventMessage = 'Thằng Bạn Thân cười khúc khích vừa lén nhét gì đó vào đáy vali...';
+  const actorName = state.characters[actorId]?.name ?? 'Thằng Bạn Thân';
+  state.lastEventMessage = `${actorName} cười khúc khích vừa lén nhét gì đó vào đáy vali...`;
   return true;
 }
 
@@ -178,7 +288,7 @@ export function applyFriendlyFire(
   targetId: CharacterId,
   action: 'bonk' | 'sandal_throw' | 'shove',
 ): string {
-  const target = state.characters[targetId];
+  const target = ensureCharacterSlot(state, targetId, undefined, state.characters[targetId]?.isOnline ?? false);
   target.physiology.bruiseLevel = clamp(target.physiology.bruiseLevel + 1, 0, 3);
   target.physiology.stress = clamp(target.physiology.stress + 18, 0, 100);
   target.physiology.chill = clamp(target.physiology.chill - 10, 0, 100);
@@ -195,23 +305,23 @@ export function applyFriendlyFire(
 }
 
 /**
- * Chiêu "Mặc chồng áo lên người" ngay tại sảnh sân bay để lách phí quá cân 7kg.
+ * Chiêu "Mặc chồng áo lên người" ngay tại sảnh sân bay để lách phí quá cân.
  */
 export function wearShirtFromSuitcase(
   state: TripState,
   wearerId: CharacterId = 'player',
 ): { wornItemName: string | null; newWeightKg: number; layers: number } {
   const idx = state.suitcase.findIndex((item) => item.tags.includes('wearable_layer'));
+  const char = ensureCharacterSlot(state, wearerId, undefined, state.characters[wearerId]?.isOnline ?? false);
   if (idx < 0) {
     return {
       wornItemName: null,
       newWeightKg: getSuitcaseWeightKg(state.suitcase),
-      layers: state.characters[wearerId].physiology.extraShirtLayers,
+      layers: char.physiology.extraShirtLayers,
     };
   }
 
   const [item] = state.suitcase.splice(idx, 1);
-  const char = state.characters[wearerId];
   char.physiology.extraShirtLayers = clamp(char.physiology.extraShirtLayers + 1, 0, 5);
   char.physiology.bodyTempC = Math.round((char.physiology.bodyTempC + 0.4) * 10) / 10;
   char.physiology.stress = clamp(char.physiology.stress + 6, 0, 100);
@@ -235,8 +345,9 @@ export function discardSuitcaseItem(state: TripState, itemId: string): boolean {
 }
 
 export function evaluateAirportInspection(state: TripState): AirportInspectionReport {
+  const carryOnLimitKg = getEffectiveCarryOnLimitKg(state);
   const totalWeightKg = getSuitcaseWeightKg(state.suitcase);
-  const overweightKg = Math.max(0, Math.round((totalWeightKg - CARRY_ON_LIMIT_KG) * 100) / 100);
+  const overweightKg = Math.max(0, Math.round((totalWeightKg - carryOnLimitKg) * 100) / 100);
   const overweightFineVnd = overweightKg > 0 ? OVERWEIGHT_FINE_VND : 0;
 
   const hasEssentialId = state.suitcase.some((item) => item.tags.includes('essential_id'));
@@ -282,7 +393,7 @@ export function evaluateAirportInspection(state: TripState): AirportInspectionRe
         itemId: item.id,
         itemName: item.name,
         icon: item.icon,
-        reason: 'Phát hiện cục đá 3kg do Thằng Bạn Thân nhét trộm gây quá cân!',
+        reason: 'Phát hiện cục đá 3kg nhét trộm gây quá cân!',
         fineVnd: 0,
         confiscated: true,
         isPrank: true,
@@ -297,7 +408,7 @@ export function evaluateAirportInspection(state: TripState): AirportInspectionRe
 
   return {
     totalWeightKg,
-    carryOnLimitKg: CARRY_ON_LIMIT_KG,
+    carryOnLimitKg,
     overweightKg,
     overweightFineVnd,
     hasEssentialId,
@@ -339,7 +450,7 @@ export function commitAirportResolution(state: TripState): AirportInspectionRepo
   if (report.overweightFineVnd > 0) {
     addLedgerEntry(
       state,
-      `Phạt hành lý xách tay quá cân (${report.totalWeightKg}kg / ${CARRY_ON_LIMIT_KG}kg)`,
+      `Phạt hành lý xách tay quá cân (${report.totalWeightKg}kg / ${report.carryOnLimitKg}kg)`,
       -report.overweightFineVnd,
       'group',
       'airport',
@@ -389,32 +500,57 @@ export function commitAirportResolution(state: TripState): AirportInspectionRepo
     }
   }
 
-  // Chi phí vé máy bay / xe sân bay cơ bản tới Đà Nẵng
-  addLedgerEntry(state, 'Vé máy bay giá rẻ + Taxi về Đà Nẵng', -1_800_000, 'group', 'airport');
+  // Chi phí vé máy bay dựa theo lựa chọn trên Trip Planner
+  if (state.plan.flightTier === 'budget_2am') {
+    addLedgerEntry(
+      state,
+      'Vé máy bay siêu rẻ bay 2h sáng + Taxi về Đà Nẵng (rớt thể lực)',
+      -800_000,
+      state.plan.flightBookedBy,
+      'airport',
+    );
+    for (const ch of Object.values(state.characters)) {
+      ch.physiology.stamina = clamp(ch.physiology.stamina - 15, 0, 100);
+      ch.physiology.stress = clamp(ch.physiology.stress + 12, 0, 100);
+    }
+  } else {
+    addLedgerEntry(state, 'Vé máy bay giá rẻ + Taxi về Đà Nẵng', -1_800_000, 'group', 'airport');
+  }
 
   state.airportResolved = true;
   state.currentScene = 'golden_bridge';
   state.clockMinutes = 9 * 60 + 20; // 09:20 sáng hôm sau trên đỉnh Cầu Vàng
   state.signalStrength = 'E'; // Lên đỉnh núi Bà Nà tụt sóng!
+
+  const planNotes = state.planModified ? applyDestinationPlanConsequences(state) : [];
+
   state.lastEventMessage =
-    report.totalFineVnd > 0
-      ? `Bay tới Đà Nẵng với cái ví nhẹ bẫng sau ${formatVnd(report.totalFineVnd)} tiền phạt sân bay!`
-      : 'Thông quan trót lọt không mất đồng phạt nào! Lên thẳng Cầu Vàng thôi!';
+    planNotes.length > 0
+      ? `Tới Đà Nẵng! ${planNotes[0]}`
+      : report.totalFineVnd > 0
+        ? `Bay tới Đà Nẵng với cái ví nhẹ bẫng sau ${formatVnd(report.totalFineVnd)} tiền phạt sân bay!`
+        : 'Thông quan trót lọt không mất đồng phạt nào! Lên thẳng Cầu Vàng thôi!';
 
   return report;
 }
 
 export function evaluateHomeReturnConsequences(state: TripState): string[] {
-  if (state.homeReturnEvaluated) {
-    return [];
+  const triggered: string[] = [];
+
+  if (state.home.waterHeaterOn) {
+    triggered.push('Quên tắt Bình nóng lạnh ở Hà Nội suốt chuyến đi -> Hóa đơn EVN nhảy số!');
+  }
+  if (state.home.faucetRunning) {
+    triggered.push('Quên khóa vòi nước bồn rửa -> Sàn nhà trọ ngập lênh láng, đền chủ nhà!');
   }
 
-  const triggered: string[] = [];
+  if (state.homeReturnEvaluated) {
+    return triggered;
+  }
+
   state.clockMinutes += 180;
 
   if (state.home.waterHeaterOn) {
-    const msg = 'Quên tắt Bình nóng lạnh ở Hà Nội suốt chuyến đi -> Hóa đơn EVN nhảy số!';
-    triggered.push(msg);
     addLedgerEntry(
       state,
       'Hóa đơn EVN: Quên tắt bình nóng lạnh ở nhà',
@@ -425,8 +561,6 @@ export function evaluateHomeReturnConsequences(state: TripState): string[] {
   }
 
   if (state.home.faucetRunning) {
-    const msg = 'Quên khóa vòi nước bồn rửa -> Sàn nhà trọ ngập lênh láng, đền chủ nhà!';
-    triggered.push(msg);
     addLedgerEntry(
       state,
       'Đền bù ngập sàn nhà trọ do quên khóa vòi nước',
